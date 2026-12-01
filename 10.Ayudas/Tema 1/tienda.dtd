@@ -1,5 +1,0 @@
-<!ELEMENT tienda (producto+)>
-<!ELEMENT producto (nombre, precio)>
-<!ATTLIST producto codigo CDATA #REQUIRED>
-<!ELEMENT nombre (#PCDATA)>
-<!ELEMENT precio (#PCDATA)>
